@@ -1,0 +1,8 @@
+{
+  "name": "GastroFlash: Burgers & Pizza",
+  "description": "A premium fast-food experience featuring artisanal pizzas, juicy burgers, and an AI-powered chef assistant to help you choose your perfect meal.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
